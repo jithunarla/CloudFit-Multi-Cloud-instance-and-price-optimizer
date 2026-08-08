@@ -1,0 +1,47 @@
+# Data files
+*.json
+*.csv.gz
+*.rar
+
+# Exclude large raw datasets and generated traces (>10MB)
+data/AWS/trace/aws_workload_traces.csv
+data/Azure/trace/azure_workload_traces.csv
+data/Google/trace/borg_traces_data.csv
+data/combined_traces.csv
+data/Azure/trace/AzurePublicDataset-master/
+data/Cloud-Product-Mapping-main/
+data/AWS/price/index.csv
+
+
+# Keep small mappings and essential reference files
+!data/cross_cloud_mapping.csv
+!data/unified_pricing.csv
+
+
+# ML Models and checkpoints
+*.pt
+*.pkl
+# Optional: If you want to keep specific small configs/meta in models:
+!models/cluster_profiles.csv
+!models/cost_report.csv
+!models/forecasting_metrics.csv
+!models/xgboost_cost_metrics.csv
+!models/xgboost_cost_report.csv
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+gpu_env/
+
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
